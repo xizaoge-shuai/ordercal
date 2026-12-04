@@ -14,3 +14,6 @@ outputs/*
 build/
 dist/
 .DS_Store
+
+logs/
+*.pid
