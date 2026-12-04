@@ -1,0 +1,13 @@
+experiment: rq1_arrival_order_confusion
+description: Controlled synthetic diagnosis; not a real-network result.
+seed: 42
+samples: 200
+events_per_sample: 8
+tolerance_ms: 50
+async_config: configs/async/medium.yaml
+baselines:
+  - event_time_oracle
+  - arrival_order
+  - local_timestamp
+  - affine_ols
+  - robust_affine

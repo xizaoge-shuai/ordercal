@@ -1,0 +1,13 @@
+clock:
+  offset_ms: [-100.0, 100.0]
+  drift_ppm: [-50.0, 50.0]
+  noise_ms: 1.0
+network:
+  base_delay_ms: 30.0
+  jitter_ms: 15.0
+  dropout_rate: 0.0
+anchors:
+  count: 8
+  noise_ms: 1.0
+  outlier_rate: 0.0
+  outlier_scale_ms: 100.0

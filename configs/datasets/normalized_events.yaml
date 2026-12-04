@@ -1,0 +1,13 @@
+schema_version: ordercal.events.v1
+required_event_fields:
+  - event_id
+  - modality
+  - start_time
+  - end_time
+optional_event_fields:
+  - correspondence_id
+  - label
+time_unit: seconds
+note: >
+  This is a normalized interchange schema, not a claim about the native
+  annotation format of EPIC-KITCHENS, EPIC-SOUNDS, Ego-Exo4D, or M3ED.
